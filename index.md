@@ -5,7 +5,7 @@ lang: pl
 
 # Boreas – polityka prywatności
 
-Obowiązuje od: 16 października 2026 r.
+Obowiązuje od: 16 grudnia 2026 r.
 
 [English](en)
 
@@ -24,6 +24,7 @@ Aplikację Boreas na Androida i iOS wydaje MobidevStudio Damian Ogórek. W spraw
 Aby działać, aplikacja zapisuje w swojej własnej pamięci na urządzeniu:
 
 - wybrany język;
+- wybrany motyw;
 - informację, że wprowadzenie zostało już pokazane;
 - postęp czytania sekcji;
 - zapisane sekcje;
@@ -38,7 +39,7 @@ Kopia zapasowa systemu – Kopia zapasowa Google na Androidzie, iCloud lub kopia
 
 ## Połączenia i linki
 
-- Dotknięcie numeru alarmowego otwiera systemową aplikację Telefon z wpisanym numerem. To Ty decydujesz, czy zadzwonić. Aplikacja nigdy nie dzwoni sama.
+- Dotknięcie numeru alarmowego przekazuje ten numer systemowi urządzenia, który przygotowuje połączenie. To Ty decydujesz, czy zadzwonić. Aplikacja nigdy nie dzwoni sama.
 - Link w aplikacji otwiera się w przeglądarce. Odwiedzana strona ma własną politykę prywatności.
 
 ## Raporty o awariach
