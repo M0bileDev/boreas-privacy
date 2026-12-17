@@ -5,7 +5,7 @@ lang: en
 
 # Boreas – privacy policy
 
-Effective: 16 October 2026
+Effective: 16 December 2026
 
 [Polski](./)
 
@@ -24,6 +24,7 @@ The Boreas app for Android and iOS is published by MobidevStudio Damian Ogórek.
 To work, the app saves in its own storage on your device:
 
 - the language you chose;
+- the theme you chose;
 - that the introduction has been shown;
 - your reading progress through the sections;
 - your saved sections;
@@ -38,7 +39,7 @@ A system backup (Google backup on Android, iCloud or a computer backup on iOS) m
 
 ## Calls and links
 
-- Tapping an emergency number opens your phone's dialer with the number filled in. You decide whether to call. The app never places a call itself.
+- Tapping an emergency number passes it to your device's system, which prepares the call. You decide whether to call. The app never places a call itself.
 - A link in the app opens in your browser. The site you visit has its own privacy policy.
 
 ## Crash reports
